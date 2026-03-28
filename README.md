@@ -32,6 +32,24 @@ Use `llama-bench` to directly evaluate the VRAM and tokens-per-second capabiliti
 ./llama.cpp/build/bin/llama-bench -m data/TinyLlama.gguf -p 512 -n 512 -ngl 999 -ctk turbo3 -ctv turbo3
 ```
 
+### 3. Run a Local LLM (Inference)
+
+You can run any `.gguf` model using the newly compiled `llama-cli` or `llama-server` and force the Context Cache to automatically compress down to your Fused CUDA codebooks (`-ctk turbo3 -ctv turbo3`)!
+
+**Interactive Chat (CLI):**
+```bash
+# Example: Running TinyLlama locally with 3-bit KV Cache
+./llama.cpp/build/bin/llama-cli -m data/TinyLlama.gguf -p "You are a helpful assistant" -cnv -ngl 999 -c 4096 -ctk turbo3 -ctv turbo3
+```
+
+**Local API Server (OpenAI Compatible):**
+```bash
+./llama.cpp/build/bin/llama-server -m data/TinyLlama.gguf --port 8080 -ngl 999 -c 4096 -ctk turbo3 -ctv turbo3
+```
+* `-ctk turbo3 -ctv turbo3`: Compresses the K/V sequence into 3-bit TurboQuant caches!
+* `-ngl 999`: Offloads all layers to the GPU.
+* `-c 4096`: Sets maximum context window.
+
 ---
 
 ## Python Benchmark Runner
