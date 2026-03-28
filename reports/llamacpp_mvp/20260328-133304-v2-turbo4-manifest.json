@@ -1,0 +1,34 @@
+{
+  "run_id": "20260328-133304",
+  "variant": {
+    "name": "turbo4",
+    "cache_type_k": "turbo4",
+    "cache_type_v": "turbo4"
+  },
+  "config_path": "C:\\Users\\a1\\Documents\\myprojects\\TurboQuant\\configs\\llamacpp_mvp_compare.json",
+  "command": [
+    "C:/Users/a1/Documents/myprojects/llama.cpp/build/bin/Release/llama-bench.exe",
+    "-m",
+    "C:/Models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+    "-ctk",
+    "turbo4",
+    "-ctv",
+    "turbo4",
+    "-ngl",
+    "99",
+    "-t",
+    "8",
+    "-n",
+    "128",
+    "-p",
+    "0",
+    "-fa",
+    "1",
+    "-pg",
+    "8192,128",
+    "-pg",
+    "16384,128"
+  ],
+  "command_shell": "C:/Users/a1/Documents/myprojects/llama.cpp/build/bin/Release/llama-bench.exe -m C:/Models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf -ctk turbo4 -ctv turbo4 -ngl 99 -t 8 -n 128 -p 0 -fa 1 -pg 8192,128 -pg 16384,128",
+  "dry_run": true
+}

@@ -1,0 +1,16 @@
+{
+  "binary_path": "C:\\path\\to\\llama.cpp\\build\\bin\\llama-bench.exe",
+  "binary_exists": false,
+  "model_path": "C:\\path\\to\\model.gguf",
+  "model_exists": false,
+  "flag_probe": {
+    "ctk_like": false,
+    "ctv_like": false
+  },
+  "warnings": [],
+  "errors": [
+    "binary_path does not exist: C:\\path\\to\\llama.cpp\\build\\bin\\llama-bench.exe",
+    "model_path does not exist: C:\\path\\to\\model.gguf"
+  ],
+  "ok": false
+}

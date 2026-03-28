@@ -1,0 +1,41 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cuda",
+  "contexts": [
+    64
+  ],
+  "bits_list": [
+    4
+  ],
+  "k_bits_list": [
+    4
+  ],
+  "v_bits_list": [
+    3
+  ],
+  "num_prompts": 1,
+  "adaptive_k_by_norm": true,
+  "kv_norm_thresholds": [
+    10.0,
+    60.0
+  ],
+  "packed_signs_accounting": true,
+  "results": [
+    {
+      "bits": 4,
+      "k_bits_base": 4,
+      "v_bits": 3,
+      "context_len": 64,
+      "layers": 24,
+      "heads": 2,
+      "prompts": 1,
+      "adaptive_k_by_norm": true,
+      "packed_signs_accounting": true,
+      "checks": 48,
+      "cosine_mean": 0.9963571948901304,
+      "top1_match_percent": 54.166666666666664,
+      "top5_match_percent": 85.41666666666667,
+      "compression_ratio": 5.953488372093023
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "binary_path": "C:\\Users\\a1\\Documents\\myprojects\\llama.cpp\\build\\bin\\Release\\llama-bench.exe",
+  "binary_exists": true,
+  "model_path": "C:\\Models\\Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+  "model_exists": true,
+  "flag_probe": {
+    "ctk_like": true,
+    "ctv_like": true
+  },
+  "kv_type_probe": {
+    "has_probe_output": true,
+    "turbo3_mode": "proxy->q4_0",
+    "turbo4_mode": "proxy->q5_0",
+    "turbo_real_available": false,
+    "raw": "KV cache type capabilities:\n  f16     : real\n  bf16    : real\n  q8_0    : real\n  q4_0    : real\n  q4_1    : real\n  q5_0    : real\n  q5_1    : real\n  iq4_nl  : real\n  turbo3  : proxy->q4_0\n  turbo4  : proxy->q5_0\n\n"
+  },
+  "warnings": [],
+  "errors": [],
+  "ok": true
+}

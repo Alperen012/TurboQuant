@@ -1,0 +1,13 @@
+{
+  "binary_path": "C:\\Users\\a1\\Documents\\myprojects\\llama.cpp\\build\\bin\\Release\\llama-bench.exe",
+  "binary_exists": true,
+  "model_path": "C:\\Models\\Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+  "model_exists": true,
+  "flag_probe": {
+    "ctk_like": true,
+    "ctv_like": true
+  },
+  "warnings": [],
+  "errors": [],
+  "ok": true
+}

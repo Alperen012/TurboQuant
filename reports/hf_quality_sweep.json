@@ -1,0 +1,49 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cuda",
+  "prompt": "Explain TurboQuant in one paragraph.",
+  "max_new_tokens": 8,
+  "use_qjl": true,
+  "qjl_sketch_dim": 128,
+  "runs": [
+    {
+      "bits": 3,
+      "token_match_percent": 12,
+      "kv_prefill_summary": {
+        "layers": 24.0,
+        "mean_key_mse": 154.42956236589674,
+        "mean_value_mse": 1.253945242817314,
+        "mean_key_compression": 1.6000000000000003,
+        "mean_value_compression": 1.6000000000000003
+      },
+      "baseline_text": " TurboQuant is a high-performance, high",
+      "quantized_cache_text": " Turbo, \u0646\u0648\u0641\u0645\u0628\u0631\u5de7\u8ff7\u6bb5 paragraphexplain"
+    },
+    {
+      "bits": 4,
+      "token_match_percent": 25,
+      "kv_prefill_summary": {
+        "layers": 24.0,
+        "mean_key_mse": 28.962627156730452,
+        "mean_value_mse": 0.24714494179716728,
+        "mean_key_compression": 1.5238095238095237,
+        "mean_value_compression": 1.5238095238095237
+      },
+      "baseline_text": " TurboQuant is a high-performance, high",
+      "quantized_cache_text": " Turbo Turbo, in, in, Quant"
+    },
+    {
+      "bits": 5,
+      "token_match_percent": 25,
+      "kv_prefill_summary": {
+        "layers": 24.0,
+        "mean_key_mse": 4.818051291527253,
+        "mean_value_mse": 0.03642919534541988,
+        "mean_key_compression": 1.4545454545454544,
+        "mean_value_compression": 1.4545454545454544
+      },
+      "baseline_text": " TurboQuant is a high-performance, high",
+      "quantized_cache_text": " TurboQuant\u7518},\" Quant is in is"
+    }
+  ]
+}

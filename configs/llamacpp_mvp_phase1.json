@@ -1,0 +1,12 @@
+{
+  "binary_path": "C:/Users/a1/Documents/myprojects/llama.cpp/build/bin/Release/llama-bench.exe",
+  "model_path": "C:/Models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+  "cache_type_k": "turbo3",
+  "cache_type_v": "turbo3",
+  "gpu_layers": 99,
+  "flash_attention": true,
+  "threads": 8,
+  "prefill_tokens": [8192, 16384],
+  "decode_tokens": 128,
+  "extra_args": []
+}

@@ -1,0 +1,88 @@
+Metadata-Version: 2.4
+Name: turboquant-reference
+Version: 0.1.0
+Summary: Reference implementation of TurboQuant (PolarQuant + optional QJL residual)
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0; extra == "dev"
+Requires-Dist: ruff>=0.5.0; extra == "dev"
+Provides-Extra: hf
+Requires-Dist: torch>=2.2; extra == "hf"
+Requires-Dist: transformers>=4.40; extra == "hf"
+Requires-Dist: accelerate>=0.28; extra == "hf"
+
+# TurboQuant Reference
+
+Reference implementation workspace for TurboQuant research and validation.
+
+## Practical usage (no fluff)
+
+Use this repo in 3 modes:
+
+1. **Single run check** ("does it run?")
+2. **Bit sweep** ("which bit-width is least bad?")
+3. **Attention fidelity validation** ("paper-style metric check")
+
+If you only do one thing, do this sequence:
+
+```text
+python -m pip install -e .[dev,hf]
+python scripts/run_hf_turboquant_demo.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cuda --max-new-tokens 8 --output-json reports/hf_demo_results_cuda.json
+python scripts/run_hf_quality_sweep.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cuda --max-new-tokens 8 --bits-list 3,4,5 --output-json reports/hf_quality_sweep.json --output-md reports/hf_quality_sweep.md
+python scripts/validate_hf_attention_asymmetric.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cuda --contexts 512,2048 --bits-list 2,3,4 --output-json reports/hf_attention_asymmetric_validation.json --output-md reports/hf_attention_asymmetric_validation.md
+```
+
+If CUDA is unavailable, change `--device cuda` to `--device cpu`.
+
+## Quick start
+
+1. Create a virtual environment
+2. Install package with dev extras
+3. Run tests
+
+```text
+python -m pip install -e .[dev]
+python -m pytest
+```
+
+## Hugging Face LLM integration (experimental)
+
+This repository now includes an **optional** integration path to:
+
+1. Download/load an open-source HF CausalLM model
+2. Run baseline generation
+3. Run TurboQuant KV-cache **quantized-cache emulation** generation
+4. Output distortion/compression and token-match metrics
+
+Install optional dependencies:
+
+```text
+python -m pip install -e .[dev,hf]
+```
+
+Run demo:
+
+```text
+python scripts/run_hf_turboquant_demo.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cpu --max-new-tokens 32 --output-json reports/hf_demo_results.json
+```
+
+Run quality sweep (bits comparison):
+
+```text
+python scripts/run_hf_quality_sweep.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cuda --max-new-tokens 8 --bits-list 3,4,5,6 --output-json reports/hf_quality_sweep.json --output-md reports/hf_quality_sweep.md
+```
+
+Run asymmetric attention validation (closer to TurboQuant paper-style evaluation):
+
+```text
+python scripts/validate_hf_attention_asymmetric.py --model-id Qwen/Qwen2.5-0.5B-Instruct --device cuda --contexts 512,2048 --bits-list 2,3,4 --output-json reports/hf_attention_asymmetric_validation.json --output-md reports/hf_attention_asymmetric_validation.md
+```
+
+Notes:
+
+- This is KV-cache quantization emulation (quantize->dequantize in Python loop), not a fused native compressed runtime.
+- For untrusted models, keep `--trust-remote-code` unset (default false).

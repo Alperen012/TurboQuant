@@ -1,0 +1,29 @@
+{
+  "sample_count": 2,
+  "samples": [
+    {
+      "value": 80.66,
+      "std": 5.75
+    },
+    {
+      "value": 171.18,
+      "std": 8.85
+    }
+  ],
+  "has_measurements": true,
+  "run_id": "20260328-144553",
+  "variant": {
+    "name": "turbo4",
+    "cache_type_k": "turbo4",
+    "cache_type_v": "turbo4"
+  },
+  "return_code": 0,
+  "proxy_aliases": {
+    "turbo4": "q5_0"
+  },
+  "effective_cache_type_k": "q5_0",
+  "effective_cache_type_v": "q5_0",
+  "raw_path": "C:\\Users\\a1\\Documents\\myprojects\\TurboQuant\\reports\\llamacpp_mvp_fast\\20260328-144553-v2-turbo4-raw.txt",
+  "manifest_path": "C:\\Users\\a1\\Documents\\myprojects\\TurboQuant\\reports\\llamacpp_mvp_fast\\20260328-144553-v2-turbo4-manifest.json",
+  "mean_of_means": 125.92
+}

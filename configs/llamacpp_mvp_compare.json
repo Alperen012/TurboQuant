@@ -1,0 +1,32 @@
+{
+  "binary_path": "C:/Users/a1/Documents/myprojects/llama.cpp/build/bin/Release/llama-bench.exe",
+  "model_path": "C:/Models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+  "gpu_layers": 99,
+  "flash_attention": true,
+  "threads": 8,
+  "prefill_tokens": [8192, 16384],
+  "decode_tokens": 128,
+  "vram_probe_mode": "auto",
+  "turbo_telemetry_enabled": true,
+  "quality_metric_file": "",
+  "quality_metric_key": "quality_metric",
+  "quality_metric_name": "quality_metric",
+  "extra_args": [],
+  "compare_variants": [
+    {
+      "name": "baseline_q8",
+      "cache_type_k": "q8_0",
+      "cache_type_v": "q8_0"
+    },
+    {
+      "name": "turbo3",
+      "cache_type_k": "turbo3",
+      "cache_type_v": "turbo3"
+    },
+    {
+      "name": "turbo4",
+      "cache_type_k": "turbo4",
+      "cache_type_v": "turbo4"
+    }
+  ]
+}

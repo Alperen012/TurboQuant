@@ -1,0 +1,40 @@
+{
+  "config": {
+    "seq_lens": [
+      512,
+      2048,
+      8192
+    ],
+    "dim": 128,
+    "layers": 8,
+    "heads": 2,
+    "bits": 3,
+    "qjl": true,
+    "qjl_sketch_dim": 128,
+    "queries": 8,
+    "seed": 0
+  },
+  "results": [
+    {
+      "seq_len": 512,
+      "cosine_mean": 0.35040121559693516,
+      "top1_match": 0.0234375,
+      "top5_match": 0.1484375,
+      "compression_ratio": 2.782608695652174
+    },
+    {
+      "seq_len": 2048,
+      "cosine_mean": 0.3505084017521378,
+      "top1_match": 0.015625,
+      "top5_match": 0.0703125,
+      "compression_ratio": 2.782608695652174
+    },
+    {
+      "seq_len": 8192,
+      "cosine_mean": 0.35551969033846376,
+      "top1_match": 0.0078125,
+      "top5_match": 0.0390625,
+      "compression_ratio": 2.782608695652174
+    }
+  ]
+}

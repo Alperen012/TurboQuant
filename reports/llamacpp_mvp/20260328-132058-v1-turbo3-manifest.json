@@ -1,0 +1,34 @@
+{
+  "run_id": "20260328-132058",
+  "variant": {
+    "name": "turbo3",
+    "cache_type_k": "turbo3",
+    "cache_type_v": "turbo3"
+  },
+  "config_path": "C:\\Users\\a1\\Documents\\myprojects\\TurboQuant\\configs\\llamacpp_mvp_compare.json",
+  "command": [
+    "C:/path/to/llama.cpp/build/bin/llama-bench.exe",
+    "-m",
+    "C:/path/to/model.gguf",
+    "-ctk",
+    "turbo3",
+    "-ctv",
+    "turbo3",
+    "-ngl",
+    "99",
+    "-t",
+    "8",
+    "-n",
+    "128",
+    "-p",
+    "0",
+    "-fa",
+    "1",
+    "-pg",
+    "8192,128",
+    "-pg",
+    "16384,128"
+  ],
+  "command_shell": "C:/path/to/llama.cpp/build/bin/llama-bench.exe -m C:/path/to/model.gguf -ctk turbo3 -ctv turbo3 -ngl 99 -t 8 -n 128 -p 0 -fa 1 -pg 8192,128 -pg 16384,128",
+  "dry_run": true
+}

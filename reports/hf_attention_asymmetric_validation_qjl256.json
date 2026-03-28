@@ -1,0 +1,23 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cuda",
+  "contexts": [
+    512
+  ],
+  "bits_list": [
+    4
+  ],
+  "results": [
+    {
+      "bits": 4,
+      "context_len": 402,
+      "layers": 24,
+      "heads": 2,
+      "checks": 48,
+      "cosine_mean": 0.9964082942397109,
+      "top1_match_percent": 45.833333333333336,
+      "top5_match_percent": 66.66666666666667,
+      "compression_ratio": 1.5421686746987953
+    }
+  ]
+}

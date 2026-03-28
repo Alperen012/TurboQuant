@@ -1,0 +1,110 @@
+[
+  {
+    "seq_len": 512,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 15.058000004501082,
+    "score_total_ms": 20.90410000528209,
+    "end_to_end_ms": 35.96210000978317
+  },
+  {
+    "seq_len": 512,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 37.24450001027435,
+    "score_total_ms": 21.566799987340346,
+    "end_to_end_ms": 58.8112999976147
+  },
+  {
+    "seq_len": 2048,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 60.5234999966342,
+    "score_total_ms": 86.51069999905303,
+    "end_to_end_ms": 147.03419999568723
+  },
+  {
+    "seq_len": 2048,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 145.92650000122376,
+    "score_total_ms": 85.57640000071842,
+    "end_to_end_ms": 231.50290000194218
+  },
+  {
+    "seq_len": 8192,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 236.17670001112856,
+    "score_total_ms": 343.95920000679325,
+    "end_to_end_ms": 580.1359000179218
+  },
+  {
+    "seq_len": 8192,
+    "dim": 64,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 580.1748999947449,
+    "score_total_ms": 342.2602999926312,
+    "end_to_end_ms": 922.4351999873761
+  },
+  {
+    "seq_len": 512,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 29.21029999561142,
+    "score_total_ms": 43.12950000166893,
+    "end_to_end_ms": 72.33979999728035
+  },
+  {
+    "seq_len": 512,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 74.16899999952875,
+    "score_total_ms": 43.375399996875785,
+    "end_to_end_ms": 117.54439999640454
+  },
+  {
+    "seq_len": 2048,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 127.90209999366198,
+    "score_total_ms": 234.8611999914283,
+    "end_to_end_ms": 362.76329998509027
+  },
+  {
+    "seq_len": 2048,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 285.67919999477454,
+    "score_total_ms": 169.18860000441782,
+    "end_to_end_ms": 454.86779999919236
+  },
+  {
+    "seq_len": 8192,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": false,
+    "quant_total_ms": 464.940599995316,
+    "score_total_ms": 673.4250000008615,
+    "end_to_end_ms": 1138.3655999961775
+  },
+  {
+    "seq_len": 8192,
+    "dim": 128,
+    "bits": 3,
+    "use_qjl": true,
+    "quant_total_ms": 1157.571999996435,
+    "score_total_ms": 680.3087000007508,
+    "end_to_end_ms": 1837.8806999971857
+  }
+]

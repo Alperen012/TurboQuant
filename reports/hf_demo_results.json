@@ -1,0 +1,18 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cpu",
+  "bits": 3,
+  "use_qjl": true,
+  "qjl_sketch_dim": 128,
+  "max_new_tokens": 8,
+  "token_match_percent": 12,
+  "kv_prefill_summary": {
+    "layers": 24.0,
+    "mean_key_mse": 154.4282099698785,
+    "mean_value_mse": 1.2541342555580148,
+    "mean_key_compression": 1.6000000000000003,
+    "mean_value_compression": 1.6000000000000003
+  },
+  "baseline_text": " TurboQuant is a high-performance, high",
+  "quantized_cache_text": " Turbo,.ONEVIP\" ql\u6bb5 specifically"
+}
