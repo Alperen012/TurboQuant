@@ -68,7 +68,7 @@ def main():
     
     results = {}
     
-    print(f"=== TurboQuant PPL Benchmark ===")
+    print("=== TurboQuant PPL Benchmark ===")
     print(f"Model: {model_path.name}")
     print(f"Dataset: {dataset_path.name}")
     print(f"Context: {args.ctx}\n")

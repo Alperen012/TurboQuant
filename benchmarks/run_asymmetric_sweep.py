@@ -39,7 +39,7 @@ def main():
     
     results = {}
     
-    print(f"=== TurboQuant Asymmetric Sweep ===")
+    print("=== TurboQuant Asymmetric Sweep ===")
     print(f"Model: {model_path.name}")
     print(f"Dataset: {dataset_path.name}")
     print(f"Context: {args.ctx}\n")

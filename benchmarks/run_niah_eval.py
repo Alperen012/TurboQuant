@@ -66,7 +66,7 @@ def main():
     
     results = {cfg: {} for cfg in configs}
     
-    print(f"=== TurboQuant Context Retrieval (NIAH) Benchmark ===")
+    print("=== TurboQuant Context Retrieval (NIAH) Benchmark ===")
     print(f"Model: {model_path.name}")
     print(f"Max Context: {args.max_ctx}\n")
     

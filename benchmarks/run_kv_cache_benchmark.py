@@ -235,8 +235,8 @@ class GpuMonitor:
                         lines = f.readlines()
                         # Some lines might have headers or be empty if nvidia-smi just started
                         numeric_values = []
-                        for l in lines:
-                            clean = l.strip()
+                        for line in lines:
+                            clean = line.strip()
                             if clean and clean.replace('.', '', 1).isdigit():
                                 numeric_values.append(float(clean))
                         
@@ -499,8 +499,8 @@ def generate_markdown_report(results, kv_types, context, n_tokens, model_name,
     lines.append("")
     lines.append("## Configuration")
     lines.append("")
-    lines.append(f"| Parameter | Value |")
-    lines.append(f"|-----------|-------|")
+    lines.append("| Parameter | Value |")
+    lines.append("|-----------|-------|")
     lines.append(f"| Model | `{model_name}` |")
     lines.append(f"| Context Window | {context} tokens |")
     lines.append(f"| Tokens Generated | {n_tokens} |")

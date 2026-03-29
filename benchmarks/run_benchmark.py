@@ -1,5 +1,4 @@
 import subprocess
-import os
 
 model_path = r"C:\Users\a1\Documents\myprojects\TurboQuant\data\TinyLlama.gguf"
 binary_path = r"..\..\llama.cpp\build\bin\llama-cli.exe"
