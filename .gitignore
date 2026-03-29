@@ -1,0 +1,36 @@
+# Build directories
+build/
+llama.cpp/build/
+out/
+bin/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.env/
+
+# Model files
+*.gguf
+models/
+data/
+
+# Logs and temporary files
+*.log
+*log.txt
+tmp_bench/
+reports/llamacpp_mvp/**/*.json
+reports/llamacpp_mvp/**/*.txt
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
