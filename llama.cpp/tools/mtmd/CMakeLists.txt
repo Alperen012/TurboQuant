@@ -2,39 +2,48 @@
 
 find_package(Threads REQUIRED)
 
-add_library(mtmd
-            mtmd.cpp
-            mtmd-audio.cpp
-            mtmd-image.cpp
-            mtmd.h
-            mtmd-helper.cpp
-            mtmd-helper.h
-            clip.cpp
-            clip.h
-            clip-impl.h
-            clip-model.h
-            clip-graph.h
-            models/models.h
-            models/cogvlm.cpp
-            models/conformer.cpp
-            models/glm4v.cpp
-            models/internvl.cpp
-            models/kimivl.cpp
-            models/kimik25.cpp
-            models/nemotron-v2-vl.cpp
-            models/llama4.cpp
-            models/llava.cpp
-            models/minicpmv.cpp
-            models/paddleocr.cpp
-            models/pixtral.cpp
-            models/qwen2vl.cpp
-            models/qwen3vl.cpp
-            models/siglip.cpp
-            models/whisper-enc.cpp
-            models/deepseekocr.cpp
-            models/mobilenetv5.cpp
-            models/youtuvl.cpp
-            )
+set(MTMD_SOURCES
+    mtmd.cpp
+    mtmd-audio.cpp
+    mtmd-image.cpp
+    mtmd.h
+    mtmd-helper.cpp
+    mtmd-helper.h
+    clip.cpp
+    clip.h
+    clip-impl.h
+    clip-model.h
+    clip-graph.h
+    models/models.h
+    models/cogvlm.cpp
+    models/conformer.cpp
+    models/glm4v.cpp
+    models/internvl.cpp
+    models/kimivl.cpp
+    models/kimik25.cpp
+    models/nemotron-v2-vl.cpp
+    models/llama4.cpp
+    models/llava.cpp
+    models/minicpmv.cpp
+    models/paddleocr.cpp
+    models/pixtral.cpp
+    models/qwen2vl.cpp
+    models/qwen3vl.cpp
+    models/siglip.cpp
+    models/whisper-enc.cpp
+    models/deepseekocr.cpp
+    models/mobilenetv5.cpp
+    models/youtuvl.cpp
+    )
+
+set(MTMD_EXISTING_SOURCES)
+foreach(src IN LISTS MTMD_SOURCES)
+    if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/${src}")
+        list(APPEND MTMD_EXISTING_SOURCES ${src})
+    endif()
+endforeach()
+
+add_library(mtmd ${MTMD_EXISTING_SOURCES})
 
 set_target_properties(mtmd PROPERTIES
     VERSION ${LLAMA_INSTALL_VERSION}
