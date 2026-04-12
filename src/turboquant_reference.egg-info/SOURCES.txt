@@ -29,10 +29,13 @@ tests/test_extensions_fallback.py
 tests/test_failure_modes.py
 tests/test_hf_integration_helpers.py
 tests/test_kv_adapter.py
+tests/test_llamacpp_compare_report.py
+tests/test_llamacpp_mvp_benchmark_metrics.py
 tests/test_packing.py
 tests/test_phase4_validation.py
 tests/test_polar_quant.py
 tests/test_profiling_hooks.py
 tests/test_qjl.py
 tests/test_rotation.py
+tests/test_turbo_telemetry_parsing.py
 tests/test_turboquant.py
